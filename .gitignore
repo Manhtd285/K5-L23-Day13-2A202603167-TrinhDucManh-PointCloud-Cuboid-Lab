@@ -68,3 +68,16 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 Thumbs.db
+
+# VF3D-Prelabel: chặn weights, cache, và file JSON/ảnh sinh tự động
+prelabel/weights/
+prelabel/cache/
+prelabel/outputs/
+*.onnx
+*.engine
+*.pt
+*.pth
+*prelabel_boxes*.json
+*prelabel_qc_report*.json
+cvat-2.81.0/
+prelabel/
